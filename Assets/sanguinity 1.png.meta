@@ -1,0 +1,624 @@
+fileFormatVersion: 2
+guid: d05991e0904224a4dbef217ffad91440
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2275941036827677503
+    second: sanguinity 1_0
+  - first:
+      213: -3227228717532673303
+    second: sanguinity 1_1
+  - first:
+      213: 1447057922756960732
+    second: sanguinity 1_2
+  - first:
+      213: 7398932316316795518
+    second: sanguinity 1_3
+  - first:
+      213: 2597565667915804812
+    second: sanguinity 1_4
+  - first:
+      213: -8892822245310440226
+    second: sanguinity 1_5
+  - first:
+      213: 3847137267109953744
+    second: sanguinity 1_6
+  - first:
+      213: 4630930285756516613
+    second: sanguinity 1_7
+  - first:
+      213: -7149158066042497709
+    second: sanguinity 1_8
+  - first:
+      213: 6273096551558398258
+    second: sanguinity 1_9
+  - first:
+      213: 6184779064183965809
+    second: sanguinity 1_10
+  - first:
+      213: -3392293096686525107
+    second: sanguinity 1_11
+  - first:
+      213: -7605750873887212500
+    second: sanguinity 1_12
+  - first:
+      213: 2889392381872732329
+    second: sanguinity 1_13
+  - first:
+      213: 1458731413654005261
+    second: sanguinity 1_14
+  - first:
+      213: 7180921388054627142
+    second: sanguinity 1_15
+  - first:
+      213: 5266983923396186277
+    second: sanguinity 1_16
+  - first:
+      213: 7229243739660968533
+    second: sanguinity 1_17
+  - first:
+      213: -6512047951264394993
+    second: sanguinity 1_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sanguinity 1_0
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 1427
+        width: 198
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cce62a7fab3a60e0800000000000000
+      internalID: -2275941036827677503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sanguinity 1_1
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 1427
+        width: 182
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ea868a74949633d0800000000000000
+      internalID: -3227228717532673303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sanguinity 1_2
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 1431
+        width: 167
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd1e75f838bf41410800000000000000
+      internalID: 1447057922756960732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sanguinity 1_3
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 1369
+        width: 175
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e72883f8db94ea660800000000000000
+      internalID: 7398932316316795518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sanguinity 1_4
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 1427
+        width: 167
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c803fd466386c0420800000000000000
+      internalID: 2597565667915804812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sanguinity 1_5
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 1328
+        width: 62
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc5499b849569480800000000000000
+      internalID: -8892822245310440226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sanguinity 1_6
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 1328
+        width: 62
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d0814026f6c36530800000000000000
+      internalID: 3847137267109953744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sanguinity 1_7
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 1149
+        width: 119
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5098d162f8e544040800000000000000
+      internalID: 4630930285756516613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sanguinity 1_8
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 1153
+        width: 62
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3551b66ed9619cc90800000000000000
+      internalID: -7149158066042497709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sanguinity 1_9
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 1153
+        width: 167
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 231cd5dc3148e0750800000000000000
+      internalID: 6273096551558398258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sanguinity 1_10
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 1153
+        width: 62
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17845fe5acfb4d550800000000000000
+      internalID: 6184779064183965809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sanguinity 1_11
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 1091
+        width: 187
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d456df5d6672ce0d0800000000000000
+      internalID: -3392293096686525107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sanguinity 1_12
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 858
+        width: 198
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2cf5df80e1f27690800000000000000
+      internalID: -7605750873887212500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sanguinity 1_13
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 858
+        width: 119
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a87e3a001f291820800000000000000
+      internalID: 2889392381872732329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sanguinity 1_14
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 858
+        width: 174
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d06ec85fd747e3410800000000000000
+      internalID: 1458731413654005261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sanguinity 1_15
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 1036
+        width: 62
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 643400fc4f1c7a360800000000000000
+      internalID: 7180921388054627142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sanguinity 1_16
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 858
+        width: 167
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a019bff8f5181940800000000000000
+      internalID: 5266983923396186277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sanguinity 1_17
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 861
+        width: 62
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 552653901ee635460800000000000000
+      internalID: 7229243739660968533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sanguinity 1_18
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 858
+        width: 182
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f01539004ee80a5a0800000000000000
+      internalID: -6512047951264394993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sanguinity 1_0: -2275941036827677503
+      sanguinity 1_1: -3227228717532673303
+      sanguinity 1_10: 6184779064183965809
+      sanguinity 1_11: -3392293096686525107
+      sanguinity 1_12: -7605750873887212500
+      sanguinity 1_13: 2889392381872732329
+      sanguinity 1_14: 1458731413654005261
+      sanguinity 1_15: 7180921388054627142
+      sanguinity 1_16: 5266983923396186277
+      sanguinity 1_17: 7229243739660968533
+      sanguinity 1_18: -6512047951264394993
+      sanguinity 1_2: 1447057922756960732
+      sanguinity 1_3: 7398932316316795518
+      sanguinity 1_4: 2597565667915804812
+      sanguinity 1_5: -8892822245310440226
+      sanguinity 1_6: 3847137267109953744
+      sanguinity 1_7: 4630930285756516613
+      sanguinity 1_8: -7149158066042497709
+      sanguinity 1_9: 6273096551558398258
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
